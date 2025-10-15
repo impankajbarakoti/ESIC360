@@ -1,0 +1,39 @@
+@import "tailwindcss";
+
+/* @layer utilities {
+  .animate-scale-rotate-fade {
+    animation: scaleRotateFade 0.6s ease-in-out;
+  }
+
+  @keyframes scaleRotateFade {
+    0% {
+      opacity: 0;
+      transform: scale(0.9) rotate(-10deg);
+    }
+    100% {
+      opacity: 1;
+      transform: scale(1) rotate(0deg);
+    }
+  }
+} */
+
+
+@layer utilities {
+  @keyframes rise-up {
+    0% {
+      opacity: 0;
+      transform: translateY(40px);
+    }
+    100% {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+
+  .animate-rise-up {
+    animation: rise-up 1s ease-out forwards;
+  }
+}
+
+/* index.css */
+@import 'aos/dist/aos.css';
